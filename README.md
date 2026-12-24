@@ -1,20 +1,30 @@
 # Course Projects Portfolio
 
 
-张茹月本学期课程项目整理仓库，按三门课程组织。当前版本依据 `D:\Projects` 下的实际代码、Notebook、报告和实验结果编写。三门课程的精选项目文件已整理并上传到本仓库，数据集、模型权重和缓存文件已通过 `.gitignore` 排除。
+
+
+本仓库按三门课程整理课程项目，包含代码、Notebook、报告和实验结果。三门课程的精选项目文件已整理并上传到本仓库，数据集、模型权重和缓存文件已通过 `.gitignore` 排除。
+
+
 
 
 ## 课程项目总览
 
 
-| 课程 | 主要项目 | 可展示的能力 | 本地源目录 |
+
+
+| 课程 | 主要项目 | 可展示的能力 |
 |---|---|---|---|
-| Machine Learning | 图文检索与组合匹配、hard-negative 微调、SMS 分类、MLP 与优化器实验 | CLIP、InfoNCE、对比学习、实验设计、分类与优化算法 | `D:\Projects\Machine Learning` |
-| Topics in Generative AI | FVSBN、MADE、DCGAN；混合问答生成模型 baseline、n-shot、QLoRA | 生成模型、采样、训练管线、Prompt、QLoRA、评测与误差分析 | `D:\Projects\Topics_in_Generative_AI` |
-| Vision and Image | 实例检索、边界感知立体匹配、空间不均匀噪声去噪 | SIFT、ResNet 特征、SGBM、PyTorch CNN、RAFT 对照、图像恢复 | `D:\Projects\VisionAndImage` |
+| Machine Learning | 图文检索与组合匹配、hard-negative 微调、SMS 分类、MLP 与优化器实验 | CLIP、InfoNCE、对比学习、实验设计、分类与优化算法 |
+| Topics in Generative AI | FVSBN、MADE、DCGAN；混合问答生成模型 baseline、n-shot、QLoRA | 生成模型、采样、训练管线、Prompt、QLoRA、评测与误差分析 |
+| Vision and Image | 实例检索、边界感知立体匹配、空间不均匀噪声去噪 | SIFT、ResNet 特征、SGBM、PyTorch CNN、RAFT 对照、图像恢复 |
+
+
 
 
 ## 推荐的项目目录
+
+
 
 
 ```text
@@ -25,10 +35,14 @@
 └── mlp-and-optimizers/         # Assignment 2
 
 
+
+
 02-topics-in-generative-ai/
 ├── README.md
 ├── generative-models/          # Assignment
 └── qlora-qa-project/           # Project
+
+
 
 
 03-vision-and-image/
@@ -39,7 +53,11 @@
 ```
 
 
+
+
 ## 适合简历优先展示的项目
+
+
 
 
 1. **Boundary-Aware Stereo Refinement with Visibility-Guided Fusion**
@@ -48,18 +66,16 @@
    - 六场景 holdout 上，学习传播权重使 PSNR 相对固定门控平均提升 0.20 dB
 
 
+
+
 2. **混合问答任务上的 QLoRA 生成模型适配**
    - 覆盖 QA、RAG 和 math 三类任务
    - 使用 Qwen2.5-3B-Instruct、4-bit NF4 和 QLoRA
    - 正式测试集 overall 从 zero-shot baseline 的 33.66% 提升到 39.62%，RAG 从 48.29% 提升到 66.29%
 
 
+
+
 3. **Image-Text Retrieval and Compositional Matching**
    - 基于 CLIP ViT-B/32 进行 COCO 图文检索和 hard-negative 训练
    - 5 个随机种子，内部验证 accuracy 从 0.7700 提升到 0.8048
-   - 额外保留 InfoNCE control 和 Winoground development 评测，展示实验对照能力
-
-
-4. **Instance Search with SIFT and Deep Region Descriptors**
-   - 在 28,493 张 gallery 图像和 50 个 query 上比较 SIFT 与 ResNet-50 多尺度区域检索
-   - SIFT mAP@10 为 0.98，ResNet-50 区域检索 mAP@10 为 1.00
