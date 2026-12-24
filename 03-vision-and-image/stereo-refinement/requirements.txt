@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+opencv-python>=4.10,<5
+# For the trainable refiner, install torch separately using the CUDA
+# or CPU index documented in README.md.
