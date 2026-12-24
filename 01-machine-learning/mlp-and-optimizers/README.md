@@ -16,4 +16,5 @@ This assignment implements a NumPy multilayer perceptron and compares optimizati
 - Full Gradient Descent, SGD, Momentum, AdaGrad and Adam
 - Learning-rate, momentum, saddle-point and local-minimum comparisons
 
-The original dataset and exported course submission files are excluded from this staging directory. Add a clean data-download instruction and final metrics before publishing.
+The original dataset and exported submission archives are excluded. Provide the dataset through a local, untracked data directory before running the notebook.
+
