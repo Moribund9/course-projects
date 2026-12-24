@@ -1,0 +1,16 @@
+method: nshot
+model_id: Qwen/Qwen2.5-3B-Instruct
+model_revision: main
+load_in_4bit: true
+local_files_only: true
+data_zip: dataset.zip
+split_csv: CS5494_train_val_split.csv
+output_dir: artifacts
+num_demonstrations: 2
+selection: fixed_random_by_task_from_train_split
+seed: 42
+max_input_tokens: 2048
+max_new_tokens: 64
+max_new_tokens_math: 128
+do_sample: false
+

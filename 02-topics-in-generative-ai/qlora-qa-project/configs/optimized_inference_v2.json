@@ -1,0 +1,23 @@
+{
+  "status": "validation_experiment",
+  "base_3b": {
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "validation_run": "artifacts/optimization_v2/full_base"
+  },
+  "candidate_7b": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "validation_run": "artifacts/optimization_v2/full_7b"
+  },
+  "profile": "taskaware",
+  "method": "reasoned",
+  "quantization": "4-bit NF4 with double quantization",
+  "batch_size": 1,
+  "do_sample": false,
+  "max_input_tokens": 4096,
+  "max_new_tokens": {"qa": 192, "rag": 96, "math": 512},
+  "input_overflow_policy": "Remove demonstrations first; reject oversized query without silently truncating",
+  "parser": "src/answer_parsing_v2.py",
+  "train_test_policy": "Optimization and selection on fixed validation only; previous test already inspected"
+}

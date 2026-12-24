@@ -1,0 +1,62 @@
+[
+  [
+    "TRAIN_00077",
+    "qa_reference_mismatch",
+    "输出 Nnamdi Azikiwe，与参考及 accepted answers 均不符。题目中的 composed 与参考人名的对应关系仍需独立核查；这里只判定按课程参考评分错误。"
+  ],
+  [
+    "TRAIN_00099",
+    "qa_entity_mismatch",
+    "输出 George III，参考 William III；不是多余前缀或标点导致。"
+  ],
+  [
+    "TRAIN_00118",
+    "qa_entity_mismatch",
+    "输出 The Boulder Dam Bridge，不在参考别名列表中；不能仅改格式判为正确。"
+  ],
+  [
+    "TRAIN_00177",
+    "python_semantics",
+    "Python 的 and 返回第一个假值操作数：0 and 9 是 0，模型输出 9。"
+  ],
+  [
+    "TRAIN_00249",
+    "false_abstention",
+    "上下文第一段明确写 aims to progressively eliminate child labour；模型却拒答。题目 this 的指代含糊，但给定参考有原文支持。"
+  ],
+  [
+    "TRAIN_00392",
+    "unsupported_specific_answer",
+    "题目问 19m；原文为 19 by 55 feet (17 m)，不支持所问尺寸，模型忽略单位约束输出 Pardoe Theatre。"
+  ],
+  [
+    "TRAIN_00418",
+    "incomplete_answer_span",
+    "原文同时提及 simplified case-insensitive character matching 和 construction of keyboards and printers，输出只保留前一项且缺少 simplified。"
+  ],
+  [
+    "TRAIN_00793",
+    "wrong_context_span",
+    "原文直接说 wealthier areas vote Republican；模型选了随后另一统计口径的 non-Hispanic whites。属于实体范围选择错误。"
+  ],
+  [
+    "TRAIN_00065",
+    "numeric_error_unexplained",
+    "200*5+300*12+100*20=6600；输出 7600。原始输出无过程，不能确定错在具体哪一步。"
+  ],
+  [
+    "TRAIN_00112",
+    "numeric_error_unexplained",
+    "(3235-5)/19-4=166；输出 167。原始输出无过程，无法区分算术错误或条件遗漏。"
+  ],
+  [
+    "TRAIN_00124",
+    "omitted_quantity_hypothesis",
+    "按参考解释 (40+40*6)*0.7=196；输出 28 恰好等于 40*0.7，疑似遗漏幼鸟，属于基于结果的推测。"
+  ],
+  [
+    "TRAIN_00170",
+    "relation_error_unexplained",
+    "按题目及参考父亲年龄为 20*3+6=66；输出 46，缺少生成过程无法定位内部推理。"
+  ]
+]
