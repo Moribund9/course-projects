@@ -1,81 +1,39 @@
 # Course Projects Portfolio
 
+This repository contains selected coursework implementations, experiments, reports, and reproducibility materials from three courses.
 
+## Repository structure
 
+- 01-machine-learning/
+  - image-text-retrieval/ CLIP-based image-text retrieval and hard-negative training
+  - sms-classification/ SMS spam classification experiments
+  - mlp-and-optimizers/ MLP implementation and optimizer experiments
+- 02-topics-in-generative-ai/
+  - generative-models/ autoregressive models, FVSBN, MADE, and GAN experiments
+  - qlora-qa-project/ QLoRA adaptation and evaluation for mixed question-answering tasks
+- 03-vision-and-image/
+  - instance-search/ local-feature and deep-feature instance retrieval
+  - stereo-refinement/ boundary-aware stereo refinement and fusion
+  - spatial-denoising/ spatially varying noise estimation and image restoration
 
-本仓库按三门课程整理课程项目，包含代码、Notebook、报告和实验结果。三门课程的精选项目文件已整理并上传到本仓库，数据集、模型权重和缓存文件已通过 `.gitignore` 排除。
+Each project directory contains its own README with the problem definition, method, implementation details, experiment protocol, results, and usage instructions.
 
+## Selected results
 
+- Image-text retrieval hard-negative training improved internal validation accuracy from 0.7700 to 0.8048 across five seeds.
+- QLoRA evaluation improved overall accuracy from 33.66% to 39.62% and RAG accuracy from 48.29% to 66.29%.
+- Stereo refinement reached 23.62 dB full-image PSNR compared with 22.87 dB for the SGBM + WLS baseline.
+- Instance retrieval achieved mAP@10 of 0.98 with SIFT and 1.00 with the ResNet feature pipeline.
 
+## Reproducibility
 
-## 课程项目总览
+1. Enter the relevant project directory.
+2. Follow its README and environment file.
+3. Run the documented scripts or notebooks.
+4. Compare outputs with the tracked result summaries and tables.
 
+Datasets, downloaded model weights, checkpoints, caches, and other generated files are excluded from this repository. Configuration files, source code, notebooks, reports, and compact result summaries are included so that the project workflows remain inspectable.
 
+## Notes
 
-
-| 课程 | 主要项目 | 可展示的能力 |
-|---|---|---|---|
-| Machine Learning | 图文检索与组合匹配、hard-negative 微调、SMS 分类、MLP 与优化器实验 | CLIP、InfoNCE、对比学习、实验设计、分类与优化算法 |
-| Topics in Generative AI | FVSBN、MADE、DCGAN；混合问答生成模型 baseline、n-shot、QLoRA | 生成模型、采样、训练管线、Prompt、QLoRA、评测与误差分析 |
-| Vision and Image | 实例检索、边界感知立体匹配、空间不均匀噪声去噪 | SIFT、ResNet 特征、SGBM、PyTorch CNN、RAFT 对照、图像恢复 |
-
-
-
-
-## 推荐的项目目录
-
-
-
-
-```text
-01-machine-learning/
-├── README.md
-├── image-text-retrieval/       # group_coursework
-├── sms-classification/         # Assignment 1
-└── mlp-and-optimizers/         # Assignment 2
-
-
-
-
-02-topics-in-generative-ai/
-├── README.md
-├── generative-models/          # Assignment
-└── qlora-qa-project/           # Project
-
-
-
-
-03-vision-and-image/
-├── README.md
-├── instance-search/            # Assignment 1
-├── stereo-refinement/          # Assignment 2
-└── spatial-denoising/          # Project-Spatial-Denoising
-```
-
-
-
-
-## 适合简历优先展示的项目
-
-
-
-
-1. **Boundary-Aware Stereo Refinement with Visibility-Guided Fusion**
-   - PyTorch CNN、SGBM、WLS、视差传播和边界感知融合
-   - 官方三场景平均 full-image PSNR 23.62 dB，优于 SGBM + WLS 的 22.87 dB
-   - 六场景 holdout 上，学习传播权重使 PSNR 相对固定门控平均提升 0.20 dB
-
-
-
-
-2. **混合问答任务上的 QLoRA 生成模型适配**
-   - 覆盖 QA、RAG 和 math 三类任务
-   - 使用 Qwen2.5-3B-Instruct、4-bit NF4 和 QLoRA
-   - 正式测试集 overall 从 zero-shot baseline 的 33.66% 提升到 39.62%，RAG 从 48.29% 提升到 66.29%
-
-
-
-
-3. **Image-Text Retrieval and Compositional Matching**
-   - 基于 CLIP ViT-B/32 进行 COCO 图文检索和 hard-negative 训练
-   - 5 个随机种子，内部验证 accuracy 从 0.7700 提升到 0.8048
+These materials are organized for technical review and reproducibility. Course-specific requirements and experiment limitations are documented inside the corresponding project directories.
