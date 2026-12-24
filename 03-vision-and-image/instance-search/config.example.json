@@ -1,0 +1,16 @@
+{
+  "gallery": "data/gallery",
+  "queries": "data/query",
+  "boxes": "data/query_txt",
+  "box_format": "xyxy",
+  "normalized": false,
+  "coordinate_base": 0,
+  "expected_gallery": 28493,
+  "expected_queries": 50,
+  "device": "auto",
+  "batch_size": 32,
+  "sift_features": 1000,
+  "sift_max_side": 900,
+  "deep_scales": [1.0, 0.65, 0.4],
+  "output": "results"
+}
