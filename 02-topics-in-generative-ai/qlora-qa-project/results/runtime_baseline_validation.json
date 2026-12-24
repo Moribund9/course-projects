@@ -1,0 +1,9 @@
+{
+  "method": "baseline",
+  "rows": 907,
+  "wall_time_sec": 392.473,
+  "generation_time_sec": 391.647,
+  "mean_sec_per_sample": 0.4318,
+  "max_peak_gpu_memory_mb": 2083.76,
+  "output_csv": "D:\\Projects\\Topics_in_Generative_AI\\Project\\artifacts\\predictions_baseline_validation.csv"
+}

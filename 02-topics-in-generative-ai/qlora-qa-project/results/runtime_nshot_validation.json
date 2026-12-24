@@ -1,0 +1,9 @@
+{
+  "method": "nshot",
+  "rows": 907,
+  "wall_time_sec": 318.076,
+  "generation_time_sec": 316.854,
+  "mean_sec_per_sample": 0.3493,
+  "max_peak_gpu_memory_mb": 2337.62,
+  "output_csv": "D:\\Projects\\Topics_in_Generative_AI\\Project\\artifacts\\predictions_nshot_validation.csv"
+}

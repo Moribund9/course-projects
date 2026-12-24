@@ -1,0 +1,7 @@
+{
+  "train_samples": 8160,
+  "runtime_sec": 3395.13,
+  "train_loss": 0.9670945270388734,
+  "adapter_dir": "D:\\Projects\\Topics_in_Generative_AI\\Project\\artifacts\\lora_adapter",
+  "max_gpu_memory_mb": 5151.95
+}

@@ -1,0 +1,4 @@
+﻿method,qa_accuracy,rag_accuracy,math_accuracy,overall_accuracy,wall_time_sec,mean_sec_per_sample,max_peak_gpu_memory_mb
+baseline,0.22,0.471875,0.324042,0.341786,392.473,0.4318,2083.76
+nshot,0.206667,0.484375,0.243902,0.316428,318.076,0.3493,2337.62
+lora,0.283333,0.64375,0.289199,0.412348,397.138,0.4364,2205.8

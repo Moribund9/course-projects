@@ -1,0 +1,9 @@
+{
+  "method": "lora",
+  "rows": 907,
+  "wall_time_sec": 397.138,
+  "generation_time_sec": 395.783,
+  "mean_sec_per_sample": 0.4364,
+  "max_peak_gpu_memory_mb": 2205.8,
+  "output_csv": "D:\\Projects\\Topics_in_Generative_AI\\Project\\artifacts\\predictions_lora_validation.csv"
+}
