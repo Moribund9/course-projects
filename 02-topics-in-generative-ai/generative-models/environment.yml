@@ -1,0 +1,27 @@
+name: cs5494
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - torchaudio
+      - numpy
+      - pandas
+      - scipy
+      - scikit-learn
+      - pillow
+      - matplotlib
+      - seaborn
+      - jupyter
+      - jupyterlab
+      - notebook
+      - ipykernel
+      - nbformat
+      - tensorboard
+      - tqdm
+      - rich
+      - psutil
+      - pyyaml

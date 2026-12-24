@@ -1,0 +1,24 @@
+# Portable top-level dependencies for CS5494 Assignment.
+# Create/activate the conda environment first, then run:
+#   python -m pip install -r requirements.txt
+
+torch
+torchvision
+torchaudio
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+matplotlib
+seaborn
+jupyter
+jupyterlab
+notebook
+ipykernel
+nbformat
+tensorboard
+tqdm
+rich
+psutil
+pyyaml
